@@ -67,7 +67,7 @@ function drop(e) {
 
             saveTasks(tasks);
             renderTasks();
-            showFeedback('Ordem da lista atualizada por arrasto.', 'success');
+            showFeedback('Ordem da lista atualizada.', 'success');
         }
     }
 }
@@ -255,5 +255,6 @@ taskInput.addEventListener('keypress', (e) => {
         addTask();
     }
 });
+
 
 document.addEventListener('DOMContentLoaded', renderTasks);
